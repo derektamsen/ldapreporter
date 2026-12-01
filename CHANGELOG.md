@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.13](https://github.com/derektamsen/ldapreporter/compare/v0.6.12...v0.6.13) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** bump the codeql-action group with 3 updates ([#140](https://github.com/derektamsen/ldapreporter/issues/140)) ([fc42ea2](https://github.com/derektamsen/ldapreporter/commit/fc42ea20a8dd785173b95b76a99bdd0c22816e96))
+
 ## [0.6.12](https://github.com/derektamsen/ldapreporter/compare/v0.6.11...v0.6.12) (2026-11-24)
 
 
