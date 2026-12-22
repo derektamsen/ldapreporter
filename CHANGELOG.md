@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.14](https://github.com/derektamsen/ldapreporter/compare/v0.6.13...v0.6.14) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.3 ([#143](https://github.com/derektamsen/ldapreporter/issues/143)) ([aea52bd](https://github.com/derektamsen/ldapreporter/commit/aea52bd3379ed3fcb5694b93e9a97bdfa073b81f))
+* **deps:** bump the codeql-action group with 3 updates ([#142](https://github.com/derektamsen/ldapreporter/issues/142)) ([0e1754e](https://github.com/derektamsen/ldapreporter/commit/0e1754ee21d01b7d78a5490025498a96384bdcf6))
+
 ## [0.6.13](https://github.com/derektamsen/ldapreporter/compare/v0.6.12...v0.6.13) (2026-12-01)
 
 
