@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.15](https://github.com/derektamsen/ldapreporter/compare/v0.6.14...v0.6.15) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** bump googleapis/release-please-action from 5.0.3 to 5.0.4 ([#145](https://github.com/derektamsen/ldapreporter/issues/145)) ([8336082](https://github.com/derektamsen/ldapreporter/commit/8336082c5d7e49ac27c9f3aa5979557ef8e18a44))
+
 ## [0.6.14](https://github.com/derektamsen/ldapreporter/compare/v0.6.13...v0.6.14) (2026-12-22)
 
 
